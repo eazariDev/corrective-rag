@@ -1629,6 +1629,24 @@ langchain-core = ">=0.3.68,<0.4.0"
 pydantic = ">=2,<3"
 
 [[package]]
+name = "langchain-tavily"
+version = "0.2.11"
+description = "An integration package connecting Tavily and LangChain"
+optional = false
+python-versions = "<4.0,>=3.9"
+groups = ["main"]
+files = [
+    {file = "langchain_tavily-0.2.11-py3-none-any.whl", hash = "sha256:358317c18fbb26500bca665301450e38945f1f4f6a6f4e06406c7674a76c8d5c"},
+    {file = "langchain_tavily-0.2.11.tar.gz", hash = "sha256:ab4f5d0f7fcb276a3905aef2e38c21a334b6cbfc86b405a3238fdc9c6eae1290"},
+]
+
+[package.dependencies]
+aiohttp = ">=3.11.14,<4.0.0"
+langchain = ">=0.3.20,<0.4.0"
+langchain-core = ">=0.3.15,<0.4.0"
+requests = ">=2.32.3,<3.0.0"
+
+[[package]]
 name = "langchain-text-splitters"
 version = "0.3.9"
 description = "LangChain text splitting utilities"
@@ -4751,4 +4769,4 @@ cffi = ["cffi (>=1.11)"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4.0"
-content-hash = "e63b71773bc4d7fbf9cd0ba5376ddfdb39a63fdbc0aa754c2589bb48b03f2a29"
+content-hash = "df15545f15f798a65aa157b0ba584e2fd166221d648789e810db9d5bf1920657"
